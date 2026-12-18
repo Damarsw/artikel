@@ -1,6 +1,7 @@
 https://api.whatsapp.com/send?text=A+Decade+Of+Change%3A+Perjalanan+Sepuluh+Tahun+YATS+Colony+yang+Tidak+Hanya+Menjadi+Tempat+Singgah+di+Jogja+-+https%3A%2F%2Fmojok.co%2Fkilas%2Fperjalanan-satu-dekade-yats-colony-jogja%2F
 https://api.whatsapp.com/send?text=Belajar+Sepanjang+Hayat+ala+Dosen+UT%3A+Mengajar+Mahasiswa+Sekaligus+Menimba+Ilmu+dari+Mereka+-+https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fbelajar-sepanjang-hayat-ala-dosen-universitas-terbuka%2F
 https://api.whatsapp.com/send?text=Beralih+dari+Kopi+Susu+ke+Jamu%2C+Obat+untuk+Gen+Z+Atasi+Badan+Pegal+dan+Luka+Hati+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fkuliner%2Fjamu-tradisional-sebagai-obat-badan-dan-luka-hati-gen-z%2F
+https://api.whatsapp.com/send?text=Beratnya+Menjadi+Penglajon+Kulon+Progo+%E2%80%93+Jogja+Melewati+Jalan+Godean%2C+Jalur+Neraka+bagi+Mereka+yang+Cupu+dan+Lemah+Iman+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F
 https://api.whatsapp.com/send?text=Cara+Aman+Mendaki+Bukit+Cendono+Kala+Hujan%3A+Dari+Menekan+Ego+hingga+Bekal+Pengetahuan+yang+Matang+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fharian%2Fcara-aman-mendaki-bukit-cendono-saat-cuaca-ekstrem%2F
 https://api.whatsapp.com/send?text=Dikepung+Kampus+Besar+di+Kota+Pelajar%2C+Universitas+Terbuka+Yogyakarta+Punya+Cara+Sendiri+Menarik+Mahasiswa+-+https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fcara-universitas-terbuka-yogyakarta-tetap-eksis-di-kota-pelajar%2F
 https://api.whatsapp.com/send?text=Dulu+Petani%2C+Terpaksa+Jadi+Pemulung%2C+Kini+Warga+Putri+Cempo+Terancam+Kehilangan+Penghidupan+Lagi+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fpemulung-putri-cempo-terancam-kehilangan-penghidupan%2F
@@ -87,6 +88,7 @@ https://mojok.co/awam/cara-menghitung-dana-pensiun-dan-mengenali-program-pensiun
 https://mojok.co/awam/cara-mengurus-kartu-keluarga-baru-tanpa-calo/
 https://mojok.co/awam/cara-meningkatkan-iq/
 https://mojok.co/awam/cara-merawat-wiper-mobil-yang-benar/
+https://mojok.co/awam/cek-motor-sebelum-perjalanan-jauh/
 https://mojok.co/awam/celios-kritik-metode-bps-mengukur-kemiskinan/
 https://mojok.co/awam/ciri-ciri-modus-penipuan-loker-linkedin/
 https://mojok.co/awam/ciri-ciri-uang-palsu-dan-cara-melaporkannya-ke-pihak-yang-berwenang/
@@ -201,6 +203,7 @@ https://mojok.co/awam/perbedaan-badai-siklon-tropis-taifun-dan-hurikan/
 https://mojok.co/awam/perbedaan-dividen-interim-dividen-final-dalam-investasi-saham/
 https://mojok.co/awam/perbedaan-drama-cina-dracin-dan-drama-korea-drakor/
 https://mojok.co/awam/perbedaan-enam-jurusan-rumpun-it-agar-tak-salah-pilih-jurusan/
+https://mojok.co/awam/perbedaan-fifa-asean-cup-dan-piala-aff/
 https://mojok.co/awam/perbedaan-filsuf-sofis-dan-sufi-dari-asal-usul-dan-tokohnya/
 https://mojok.co/awam/perbedaan-fungsi-mahkamah-agung-mahkamah-konstitusi-dan-komisi-yudisial/
 https://mojok.co/awam/perbedaan-gaya-hidup-slow-living-soft-living-dan-frugal-living/
@@ -238,6 +241,7 @@ https://mojok.co/awam/rekam-jejak-mirwan-suwarso-sosok-kunci-kesuksesan-como/
 https://mojok.co/awam/rekomendasi-channel-youtube-untuk-belajar-skd-cpns/
 https://mojok.co/awam/rekomendasi-dirty-latte-di-jogja/
 https://mojok.co/awam/rekomendasi-gunung-untuk-pendaki-pemula/
+https://mojok.co/awam/rekomendasi-kerja-part-time-untuk-mahasiswa/
 https://mojok.co/awam/rekomendasi-mobil-keluarga-irit-bbm-untuk-banyak-kebutuhan/
 https://mojok.co/awam/rekomendasi-mobil-keluarga-terbaik-untuk-perjalanan-jauh/
 https://mojok.co/awam/rekomendasi-motor-matic-irit-bensin/
@@ -261,6 +265,7 @@ https://mojok.co/awam/sejarah-sistem-jurusan-sma-dan-rencana-baru-mendikdasmen/
 https://mojok.co/awam/sejarah-sumpah-pemuda-dan-agenda-jelang-100-tahun/
 https://mojok.co/awam/selain-masjid-terdekat-toilet-gratis-bersih-bisa-dijangkau-di-tempat-tempat-ini/
 https://mojok.co/awam/sepotong-hikayat-yamaha-alfa/
+https://mojok.co/awam/siapa-andi-amran-sulaiman/
 https://mojok.co/awam/sinopsis-buku-memburu-muhammad-dan-jejak-kontroversialnya/
 https://mojok.co/awam/sinopsis-film-laut-bercerita/
 https://mojok.co/awam/sosis-yummy-choice-indomaret-bedah-data-83-juta-sosis-terjual-dalam-satu-bulan-marketing-sekalian/
@@ -9468,6 +9473,7 @@ https://mojok.co/liputan/fragmen/urap-daun-mengkudu-favorit-sunan-kalijaga/
 https://mojok.co/liputan/garuda-pertiwi-diredam-thailand-di-final/
 https://mojok.co/liputan/geliatwarga/
 https://mojok.co/liputan/geliatwarga/di-balik-pengelolaan-sampah-desa-terbaik-di-jogja-kisah-begal-tobat-hingga-sampah-jadi-emas/
+https://mojok.co/liputan/geliatwarga/keluh-korban-jalan-rusak-di-jalur-neraka-yogyakarta-ibu-saya-harus-opname-3-hari/
 https://mojok.co/liputan/harian/
 https://mojok.co/liputan/harian/10-lagu-dengan-vibe-slow-living-dalam-film-perfect-days/
 https://mojok.co/liputan/harian/250-orang-bisa-kembali-melihat-jelas-usai-operasi-katarak-gratis/
@@ -11196,6 +11202,7 @@ https://mojok.co/liputan/urban/jakarta-tak-cocok-bagi-fresh-graduate/
 https://mojok.co/liputan/urban/jakarta-tak-ramah-guru-honorer/
 https://mojok.co/liputan/urban/jakarta-untuk-orang-gila-kerja-dan-ingin-pensiun-di-jogja/
 https://mojok.co/liputan/urban/jalan-di-gunungkidul-aneh-tapi-punya-cerita/
+https://mojok.co/liputan/urban/jalan-godean-jalur-neraka-penglajon-kulon-progo-jogja/
 https://mojok.co/liputan/urban/jangan-beli-iphone-demi-naik-kasta/
 https://mojok.co/liputan/urban/jasa-servis-wc-dianggap-jorok-cuan-kalahkan-umr-jogja/
 https://mojok.co/liputan/urban/jawa-timur-lebih-nrimo-dari-jogja-pengkultusan-tokoh/
@@ -15465,6 +15472,7 @@ https://mojok.co/tag/gen-z-melek-politik/
 https://mojok.co/tag/gen-z/
 https://mojok.co/tag/geotermal-gunung-lawu/
 https://mojok.co/tag/geotermal-tawangmangu/
+https://mojok.co/tag/godean/
 https://mojok.co/tag/gril-toyota-rush-2026/
 https://mojok.co/tag/guru-magang/
 https://mojok.co/tag/guru-pendamping-pembelajaran/
@@ -15486,6 +15494,7 @@ https://mojok.co/tag/jadah-tempe-mbah-carik/
 https://mojok.co/tag/jadah-tempe/
 https://mojok.co/tag/jadah/
 https://mojok.co/tag/jaga-lawu/
+https://mojok.co/tag/jalan-godean/
 https://mojok.co/tag/jamu-pegal/
 https://mojok.co/tag/jamu-tradisional/
 https://mojok.co/tag/jamu/
@@ -15511,6 +15520,7 @@ https://mojok.co/tag/kota-jogja/
 https://mojok.co/tag/krisis-guru/
 https://mojok.co/tag/kuliner-jogja/
 https://mojok.co/tag/kuliner-kaliurang/
+https://mojok.co/tag/kulon-progo/
 https://mojok.co/tag/kunir-asem/
 https://mojok.co/tag/kursus-komputer/
 https://mojok.co/tag/kursus-surakarta/
@@ -15549,6 +15559,8 @@ https://mojok.co/tag/pemulihan-trauma/
 https://mojok.co/tag/pemulung-putri-cempo/
 https://mojok.co/tag/pendidikan-surakarta/
 https://mojok.co/tag/penghidupan-pemulung/
+https://mojok.co/tag/penglajon-kulon-progo/
+https://mojok.co/tag/penglajon/
 https://mojok.co/tag/penolakan-geotermal/
 https://mojok.co/tag/penyintas-kanker/
 https://mojok.co/tag/penyintas-konflik/
@@ -15808,6 +15820,7 @@ https://mojok.co/wp-content/uploads/2026/12/Honda-Beat-jadi-investasi-Itu-pikira
 https://mojok.co/wp-content/uploads/2026/12/Hujan-dan-Ringroad-Kesialan-Warga-Jogja-yang-Harus-Dihadapi.webp
 https://mojok.co/wp-content/uploads/2026/12/Ilustrasi-polka-ungu-dengan-patch-FUAD.png
 https://mojok.co/wp-content/uploads/2026/12/Jadah-Tempe-Makanan-Khas-Kaliurang-yang-Wajib-Dicicipi.webp
+https://mojok.co/wp-content/uploads/2026/12/Jalan-Godean-Jalur-Neraka-Penglajon-Kulon-Progo-Jogja.webp
 https://mojok.co/wp-content/uploads/2026/12/Jamu-Tradisional-Atasi-Badan-Pegal-dan-Luka-Hati-Gen-Z.webp
 https://mojok.co/wp-content/uploads/2026/12/Jumpa-pers-di-Candi-Prambanan-menyambut-Swara-Prambanan-2026.webp
 https://mojok.co/wp-content/uploads/2026/12/LPK_Javacom_.webp
@@ -15853,6 +15866,7 @@ https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fkuliner%2Fjamu-tradisional-sebagai-obat-badan-dan-luka-hati-gen-z%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fgaji-tkw-di-taiwan-jauh-melampaui-guru-pns-indonesia%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fhujan-ringroad-kesialan-warga-jogja-yang-harus-dihadapi%2F
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fotomojok%2Fhonda-beat-jadi-investasi-itu-pikiran-aneh-dan-terlalu-naif%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fotomojok%2Ftoyota-rush-2026-bikin-kecewa-tapi-tetap-raja-lsuv-indonesia%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fpojokan%2Fpanduan-wisata-jogja-akhir-tahun-2026%2F
@@ -15877,21 +15891,7 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fkuliner%2Fjada
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fkuliner%2Fjamu-tradisional-sebagai-obat-badan-dan-luka-hati-gen-z%2F&text=Beralih+dari+Kopi+Susu+ke+Jamu%2C+Obat+untuk+Gen+Z+Atasi+Badan+Pegal+dan+Luka+Hati
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fgaji-tkw-di-taiwan-jauh-melampaui-guru-pns-indonesia%2F&text=Tinggalkan+Mimpi+Jadi+ASN+demi+Jadi+TKW+di+Taiwan%3A+Hidup+Lebih+Sejahtera+meski+Dihina+di+Desa
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fhujan-ringroad-kesialan-warga-jogja-yang-harus-dihadapi%2F&text=Hujan+dan+Ringroad%2C+Seporsi+Kesialan+Orang+Jogja+yang+Harus+Ditelan+Mentah-mentah
+https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F&text=Beratnya+Menjadi+Penglajon+Kulon+Progo+%E2%80%93+Jogja+Melewati+Jalan+Godean%2C+Jalur+Neraka+bagi+Mereka+yang+Cupu+dan+Lemah+Iman
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Fhonda-beat-jadi-investasi-itu-pikiran-aneh-dan-terlalu-naif%2F&text=Honda+Beat+memang+motor+yang+menyenangkan%2C+tapi+menganggap+Honda+Beat+sebagai+cara+berhemat+sekaligus+investasi+adalah+pikiran+aneh+dan+terlalu+naif
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Ftoyota-rush-2026-bikin-kecewa-tapi-tetap-raja-lsuv-indonesia%2F&text=Fans+kecewa+berat%2C+setelah+menunggu+bertahun-tahun%2C+Toyota+Rush+2026+cuma+dapat+make-up+doang%2C+padahal+mobil+yang+orang+bilang+jadul+ini+diam-diam+masih+jadi+raja+LSUV+di+indonesia
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fpojokan%2Fpanduan-wisata-jogja-akhir-tahun-2026%2F&text=Wisata+Jogja+akhir+tahun+2026%3A+Panduan+lengkap+buat+yang+belum+pernah+berwisata+dan+menghabiskan+akhir+tahun+di+jogja
-https://mojok.co/awam/perbedaan-fifa-asean-cup-dan-piala-aff/
-https://mojok.co/awam/rekomendasi-kerja-part-time-untuk-mahasiswa/
-https://mojok.co/awam/cek-motor-sebelum-perjalanan-jauh/
-https://mojok.co/awam/siapa-andi-amran-sulaiman/
-https://mojok.co/liputan/urban/jalan-godean-jalur-neraka-penglajon-kulon-progo-jogja/
-https://mojok.co/wp-content/uploads/2026/12/Jalan-Godean-Jalur-Neraka-Penglajon-Kulon-Progo-Jogja.webp
-https://mojok.co/liputan/geliatwarga/keluh-korban-jalan-rusak-di-jalur-neraka-yogyakarta-ibu-saya-harus-opname-3-hari/
-https://mojok.co/tag/godean/
-https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F&text=Beratnya+Menjadi+Penglajon+Kulon+Progo+%E2%80%93+Jogja+Melewati+Jalan+Godean%2C+Jalur+Neraka+bagi+Mereka+yang+Cupu+dan+Lemah+Iman
-https://api.whatsapp.com/send?text=Beratnya+Menjadi+Penglajon+Kulon+Progo+%E2%80%93+Jogja+Melewati+Jalan+Godean%2C+Jalur+Neraka+bagi+Mereka+yang+Cupu+dan+Lemah+Iman+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F
-https://mojok.co/tag/penglajon-kulon-progo/
-https://mojok.co/tag/jalan-godean/
-https://mojok.co/tag/penglajon/
-https://mojok.co/tag/kulon-progo/
-https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F
