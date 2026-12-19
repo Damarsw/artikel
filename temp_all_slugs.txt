@@ -6,6 +6,7 @@ https://api.whatsapp.com/send?text=Belajar+Sepanjang+Hayat+ala+Dosen+UT%3A+Menga
 https://api.whatsapp.com/send?text=Beralih+dari+Kopi+Susu+ke+Jamu%2C+Obat+untuk+Gen+Z+Atasi+Badan+Pegal+dan+Luka+Hati+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fkuliner%2Fjamu-tradisional-sebagai-obat-badan-dan-luka-hati-gen-z%2F
 https://api.whatsapp.com/send?text=Beratnya+Menjadi+Penglajon+Kulon+Progo+%E2%80%93+Jogja+Melewati+Jalan+Godean%2C+Jalur+Neraka+bagi+Mereka+yang+Cupu+dan+Lemah+Iman+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F
 https://api.whatsapp.com/send?text=Cara+Aman+Mendaki+Bukit+Cendono+Kala+Hujan%3A+Dari+Menekan+Ego+hingga+Bekal+Pengetahuan+yang+Matang+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fharian%2Fcara-aman-mendaki-bukit-cendono-saat-cuaca-ekstrem%2F
+https://api.whatsapp.com/send?text=Como+Memberi+Pesan+Kehidupan%3A+Ada+yang+Tidak+Bisa+Dibeli+oleh+Uang+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fcomo-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang%2F
 https://api.whatsapp.com/send?text=Dikepung+Kampus+Besar+di+Kota+Pelajar%2C+Universitas+Terbuka+Yogyakarta+Punya+Cara+Sendiri+Menarik+Mahasiswa+-+https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fcara-universitas-terbuka-yogyakarta-tetap-eksis-di-kota-pelajar%2F
 https://api.whatsapp.com/send?text=Dulu+Petani%2C+Terpaksa+Jadi+Pemulung%2C+Kini+Warga+Putri+Cempo+Terancam+Kehilangan+Penghidupan+Lagi+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fpemulung-putri-cempo-terancam-kehilangan-penghidupan%2F
 https://api.whatsapp.com/send?text=Fans+kecewa+berat%2C+setelah+menunggu+bertahun-tahun%2C+Toyota+Rush+2026+cuma+dapat+make-up+doang%2C+padahal+mobil+yang+orang+bilang+jadul+ini+diam-diam+masih+jadi+raja+LSUV+di+indonesia+-+https%3A%2F%2Fmojok.co%2Fotomojok%2Ftoyota-rush-2026-bikin-kecewa-tapi-tetap-raja-lsuv-indonesia%2F
@@ -38,6 +39,7 @@ https://mojok.co/author/akhmad-saputra-syarif/
 https://mojok.co/author/alan-kurniawan/
 https://mojok.co/author/janu-wisnanto/
 https://mojok.co/author/mujib/
+https://mojok.co/author/puthutea/
 https://mojok.co/author/redaksi-mojok/
 https://mojok.co/author/vinito-rahmat-febriano/
 https://mojok.co/author/yamadipati-seno/
@@ -51,6 +53,7 @@ https://mojok.co/awam/5-contoh-kasus-wakil-presiden-di-dunia-yang-pernah-mengund
 https://mojok.co/awam/5-merek-mobil-listrik-paling-laris-di-ndonesia/
 https://mojok.co/awam/5-tokoh-yang-punya-potensi-jadi-wapres-pengganti-gibran/
 https://mojok.co/awam/6-aplikasi-ai-populer-selain-chatgpt/
+https://mojok.co/awam/7-film-marvel-yang-sebaiknya-ditonton-sebelum-avengers-doomsday/
 https://mojok.co/awam/7-istilah-percintaan-gen-z-yang-perlu-diketahui/
 https://mojok.co/awam/7-kegiatan-produktif-fresh-graduate-yang-belum-dapat-kerja/
 https://mojok.co/awam/7-merek-joran-pancing-terbaik-pak-purbaya/
@@ -81,6 +84,7 @@ https://mojok.co/awam/bahaya-sengatan-tawon-vespa-dan-cara-mengatasi-sarangnya/
 https://mojok.co/awam/beda-kopi-robusta-arabika-liberika-biji-rasa-dan-kafein/
 https://mojok.co/awam/bedanya-ekonomi-mikro-dan-makro-dalam-kehidupan-sehari-hari/
 https://mojok.co/awam/biaya-dan-syarat-lengkap-balik-nama-kendaraan-motor-dan-mobil/
+https://mojok.co/awam/biaya-hidup-solo-vs-jogja/
 https://mojok.co/awam/buah-dan-sayur-penurun-darah-tinggi/
 https://mojok.co/awam/cara-budidaya-lele-untuk-pemula/
 https://mojok.co/awam/cara-cek-bpjs-nunggak-atau-tidak/
@@ -9020,6 +9024,7 @@ https://mojok.co/liputan/catatan/caruban-madiun-bikin-jatuh-hati-karena-hal-sede
 https://mojok.co/liputan/catatan/cerita-pedagang-malioboro-kerap-diintimidasi-preman/
 https://mojok.co/liputan/catatan/cerita-perantau-dan-nasi-bekal-ibu/
 https://mojok.co/liputan/catatan/circle-k-penolong-orang-kere/
+https://mojok.co/liputan/catatan/como-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang/
 https://mojok.co/liputan/catatan/dalil-islam-agar-tak-merusak-alam-untuk-gus-ulil/
 https://mojok.co/liputan/catatan/deep-talk-dengan-bapak-urai-perasaan-fatherless/
 https://mojok.co/liputan/catatan/deles-indah-adalah-bukti-klaten-bisa-bersaing-dengan-jogja/
@@ -15494,7 +15499,10 @@ https://mojok.co/tag/bunda-paud-surakarta/
 https://mojok.co/tag/candi-prambanan/
 https://mojok.co/tag/caregiver-taiwan/
 https://mojok.co/tag/carol-gilligan/
+https://mojok.co/tag/cesc-fabregas/
 https://mojok.co/tag/cimahi/
+https://mojok.co/tag/como-1907/
+https://mojok.co/tag/como/
 https://mojok.co/tag/cuti-karyawan/
 https://mojok.co/tag/daster-perempuan/
 https://mojok.co/tag/daster/
@@ -15531,6 +15539,7 @@ https://mojok.co/tag/harga-honda-beat/
 https://mojok.co/tag/harga-tiket-wisata-jogja/
 https://mojok.co/tag/harga-toyota-rush-2026/
 https://mojok.co/tag/hari-ibu-2026/
+https://mojok.co/tag/hartono/
 https://mojok.co/tag/hoaks/
 https://mojok.co/tag/hobi-unik/
 https://mojok.co/tag/honda-beat-bekas/
@@ -15564,6 +15573,7 @@ https://mojok.co/tag/karni-cempo-melawan/
 https://mojok.co/tag/keadilan-lingkungan/
 https://mojok.co/tag/kecanduan-gawai/
 https://mojok.co/tag/kehidupan-di-desa/
+https://mojok.co/tag/kekayaan-hartono/
 https://mojok.co/tag/kepahlawanan-dalam-film-aksi/
 https://mojok.co/tag/kepolisian/
 https://mojok.co/tag/kereta-api-favorit/
@@ -15600,6 +15610,7 @@ https://mojok.co/tag/mayjend-fuad/
 https://mojok.co/tag/mbah-carik/
 https://mojok.co/tag/mendaki-musim-hujan/
 https://mojok.co/tag/minuman-rempah/
+https://mojok.co/tag/mirwan-suwarso/
 https://mojok.co/tag/mojokerto/
 https://mojok.co/tag/monjali/
 https://mojok.co/tag/motor-bebek-honda/
@@ -15610,11 +15621,13 @@ https://mojok.co/tag/nataru-jogja/
 https://mojok.co/tag/nataru/
 https://mojok.co/tag/nongkrong-di-rs/
 https://mojok.co/tag/pakar-hukum-umy/
+https://mojok.co/tag/palatih-como/
 https://mojok.co/tag/panduan-wisata-jogja/
 https://mojok.co/tag/pantau-gunungkidul/
 https://mojok.co/tag/paud-solo/
 https://mojok.co/tag/pekerja/
 https://mojok.co/tag/pelatihan-kerja/
+https://mojok.co/tag/pemain-como/
 https://mojok.co/tag/pembelajaran-di-ut/
 https://mojok.co/tag/pemberantasan-korupsi/
 https://mojok.co/tag/pemberdayaan-perempuan/
@@ -15646,6 +15659,7 @@ https://mojok.co/tag/pns/
 https://mojok.co/tag/polisi/
 https://mojok.co/tag/politik/
 https://mojok.co/tag/prambanan/
+https://mojok.co/tag/prestasi-como/
 https://mojok.co/tag/proyek-panas-bumi-jenawi/
 https://mojok.co/tag/pspe-jenawi/
 https://mojok.co/tag/pt-kai/
@@ -15922,6 +15936,7 @@ https://mojok.co/wp-content/uploads/2026/12/Panduan-lengkap-wisata-Jogja-akhir-t
 https://mojok.co/wp-content/uploads/2026/12/Perempuan-Subjek-Pembangunan.webp
 https://mojok.co/wp-content/uploads/2026/12/Pertamina-Siagakan-267-SPBU-dan-19-Motoris-Pengantar-BBM-di-Jateng-DIY-Selama-Nataru.webp
 https://mojok.co/wp-content/uploads/2026/12/Polisi-Demonstran-dan-Seni-Mengelola-Konflik.jpg
+https://mojok.co/wp-content/uploads/2026/12/Tangkapan-Layar-2026-12-19-pukul-07.34.09.png
 https://mojok.co/wp-content/uploads/2026/12/Toyota-Rush-2026-bikin-kecewa-tapi-tetap-raja-LSUV-Indonesia-MOJOK.CO_.jpg
 https://mojok.co/wp-content/uploads/2026/12/YMYMYM_Cover-Front_1800x1800.jpg
 https://mojok.co/wp-content/uploads/2026/12/YUD2221-scaled.jpg
@@ -15950,6 +15965,7 @@ https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fkilas%2Fpe
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fkilas%2Fsri-sultan-tegaskan-perempuan-harus-jadi-subjek-pembangunan-saat-hari-ibu%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fkilas%2Fswara-prambanan-2026-hadirkan-pamungkas%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fkilas%2Ftiket-kereta-api-favorit-dari-jogja-dan-solo%2F
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fcomo-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fulasan-film-your-mother-your-mother-your-mother%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fbelajar-sepanjang-hayat-ala-dosen-universitas-terbuka%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fcara-universitas-terbuka-yogyakarta-tetap-eksis-di-kota-pelajar%2F
@@ -15985,6 +16001,7 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fkilas%2Fpertamina-spbu-s
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fkilas%2Fsri-sultan-tegaskan-perempuan-harus-jadi-subjek-pembangunan-saat-hari-ibu%2F&text=Hari+Ibu+2026%3A+Perempuan+sebagai+Pandhega+Keistimewan%2C+Saka+Guru+Kabudayan%2C+dan+Suluh+Peradaban
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fkilas%2Fswara-prambanan-2026-hadirkan-pamungkas%2F&text=Swara+Prambanan+2026+Hadirkan+Pamungkas+dan+Astrid+pada+Malam+Tahun+Baru
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fkilas%2Ftiket-kereta-api-favorit-dari-jogja-dan-solo%2F&text=Tiket+Kereta+Api+Favorit+dari+Jogja+dan+Solo+Mulai+Diburu%2C+KAI+Siapkan+9+Perjalanan+Tambahan+saat+Nataru
+https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fcomo-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang%2F&text=Como+Memberi+Pesan+Kehidupan%3A+Ada+yang+Tidak+Bisa+Dibeli+oleh+Uang
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fulasan-film-your-mother-your-mother-your-mother%2F&text=Your+Mother+Your+Mother+Your+Mother%3A+Saat+Kerja+Pengasuhan+Jauh+Lebih+Sulit+daripada+Membunuh
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fbelajar-sepanjang-hayat-ala-dosen-universitas-terbuka%2F&text=Belajar+Sepanjang+Hayat+ala+Dosen+UT%3A+Mengajar+Mahasiswa+Sekaligus+Menimba+Ilmu+dari+Mereka
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fcara-universitas-terbuka-yogyakarta-tetap-eksis-di-kota-pelajar%2F&text=Dikepung+Kampus+Besar+di+Kota+Pelajar%2C+Universitas+Terbuka+Yogyakarta+Punya+Cara+Sendiri+Menarik+Mahasiswa
@@ -16011,20 +16028,3 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fkantor
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Fhonda-beat-jadi-investasi-itu-pikiran-aneh-dan-terlalu-naif%2F&text=Honda+Beat+memang+motor+yang+menyenangkan%2C+tapi+menganggap+Honda+Beat+sebagai+cara+berhemat+sekaligus+investasi+adalah+pikiran+aneh+dan+terlalu+naif
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Ftoyota-rush-2026-bikin-kecewa-tapi-tetap-raja-lsuv-indonesia%2F&text=Fans+kecewa+berat%2C+setelah+menunggu+bertahun-tahun%2C+Toyota+Rush+2026+cuma+dapat+make-up+doang%2C+padahal+mobil+yang+orang+bilang+jadul+ini+diam-diam+masih+jadi+raja+LSUV+di+indonesia
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fpojokan%2Fpanduan-wisata-jogja-akhir-tahun-2026%2F&text=Wisata+Jogja+akhir+tahun+2026%3A+Panduan+lengkap+buat+yang+belum+pernah+berwisata+dan+menghabiskan+akhir+tahun+di+jogja
-https://mojok.co/awam/7-film-marvel-yang-sebaiknya-ditonton-sebelum-avengers-doomsday/
-https://mojok.co/awam/biaya-hidup-solo-vs-jogja/
-https://mojok.co/liputan/catatan/como-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang/
-https://mojok.co/author/puthutea/
-https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fcomo-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang%2F&text=Como+Memberi+Pesan+Kehidupan%3A+Ada+yang+Tidak+Bisa+Dibeli+oleh+Uang
-https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fcomo-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang%2F
-https://mojok.co/wp-content/uploads/2026/12/Tangkapan-Layar-2026-12-19-pukul-07.34.09.png
-https://mojok.co/tag/palatih-como/
-https://mojok.co/tag/cesc-fabregas/
-https://mojok.co/tag/kekayaan-hartono/
-https://mojok.co/tag/como/
-https://mojok.co/tag/mirwan-suwarso/
-https://mojok.co/tag/prestasi-como/
-https://mojok.co/tag/pemain-como/
-https://mojok.co/tag/como-1907/
-https://mojok.co/tag/hartono/
-https://api.whatsapp.com/send?text=Como+Memberi+Pesan+Kehidupan%3A+Ada+yang+Tidak+Bisa+Dibeli+oleh+Uang+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fcomo-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang%2F
