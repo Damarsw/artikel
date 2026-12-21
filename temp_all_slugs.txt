@@ -20,6 +20,7 @@ https://api.whatsapp.com/send?text=Jadah+Tempe%3A+Kudapan+Terkenal+Lintas+Genera
 https://api.whatsapp.com/send?text=Keraguan+Perempuan+Saat+Memakai+Daster+di+Luar+Rumah+dan+Pandangan+yang+Menghakiminya+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fberhenti-hakimi-perempuan-yang-pakai-daster-ke%2F
 https://api.whatsapp.com/send?text=Lewat+Lagu+Empat+Kata+Ajaib%2C+Bunda+PAUD+Solo+Cegah+Anak+Usia+Dini+%E2%80%9CIlang+Jawane%E2%80%9D+-+https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Flagu-soloku-digdoyo-yang-wajib-dibawa-anak-paud-di-solo%2F
 https://api.whatsapp.com/send?text=Mayjen+Fuad+dan+Novel+1984%3A+Bagaimana+Sosok+Rekaan+Bisa+Dianggap+Nyata+-+https%3A%2F%2Fmojok.co%2Fesai%2Fhoaks-mayjen-fuad%2F
+https://api.whatsapp.com/send?text=Nasib+Perempuan+PMS%3A+Dituntut+Profesional+Sesuai+Standar+Laki-laki+agar+Tak+Dicap+Penuh+Drama+di+Kantor+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fperempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah%2F
 https://api.whatsapp.com/send?text=Nongkrong+di+RS+demi+Merawat+Syukur%3A+Temukan+Makna+Hidup+dan+Arti+Cinta+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fharian%2Fmenemukan-makna-hidup-dari-hobi-nongkrong-di-rs%2F
 https://api.whatsapp.com/send?text=Paradoks+Anak+Muda+di+Desa%3A+Terlalu+Miskin+untuk+Membeli+Rumah+namun+Masih+Masuk+Akal+untuk+Tidak+Berhenti+Nge-Slot+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fanak-muda-desa-miskin-beli-rumah-sulit-berhenti-judol%2F
 https://api.whatsapp.com/send?text=Pertamina+Siagakan+267+SPBU+dan+19+Motoris+Pengantar+BBM+di+Jateng-DIY+Selama+Nataru+-+https%3A%2F%2Fmojok.co%2Fkilas%2Fpertamina-spbu-siaga-nataru-2026-jateng-diy%2F
@@ -50,6 +51,7 @@ https://mojok.co/awam/10-sekolah-sepak-bola-ssb-terbaik-indonesia/
 https://mojok.co/awam/12-rekomendasi-motor-yang-cocok-untuk-touring-dan-perjalanan-jauh/
 https://mojok.co/awam/4-hal-yang-perlu-diketahui-sebelum-nonton-avengers-doomsday/
 https://mojok.co/awam/5-contoh-kasus-wakil-presiden-di-dunia-yang-pernah-mengundurkan-diri/
+https://mojok.co/awam/5-fakta-doctor-doom-villain-marvel-yang-kecerdasannya-bisa-menandingi-tony-stark/
 https://mojok.co/awam/5-merek-mobil-listrik-paling-laris-di-ndonesia/
 https://mojok.co/awam/5-tokoh-yang-punya-potensi-jadi-wapres-pengganti-gibran/
 https://mojok.co/awam/6-aplikasi-ai-populer-selain-chatgpt/
@@ -11379,6 +11381,7 @@ https://mojok.co/liputan/urban/penghuni-kos-eksklusif-mual-nginep-kos-murah/
 https://mojok.co/liputan/urban/penyesalan-daftar-seleksi-cpns-di-formasi-sepi-peminat/
 https://mojok.co/liputan/urban/penyesalan-tinggalkan-bali-untuk-kerja-di-nganjuk/
 https://mojok.co/liputan/urban/perempuan-pakai-tas-cantel-di-kota-medan-dicap-centil/
+https://mojok.co/liputan/urban/perempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah/
 https://mojok.co/liputan/urban/perempuan-terpaksa-mandiri-demi-bertahan-hidup/
 https://mojok.co/liputan/urban/pergi-dari-cikarang-dan-hidup-di-jogja-nyaman-jauh-ortu/
 https://mojok.co/liputan/urban/perjuangan-jadi-maba-tanpa-sponsor-orang-tua/
@@ -15520,6 +15523,7 @@ https://mojok.co/tag/energi-panas-bumi/
 https://mojok.co/tag/esai/
 https://mojok.co/tag/ethics-of-care/
 https://mojok.co/tag/etika-kepedulian/
+https://mojok.co/tag/feminisme/
 https://mojok.co/tag/fesyen/
 https://mojok.co/tag/film-logan/
 https://mojok.co/tag/gaji-guru/
@@ -15581,6 +15585,7 @@ https://mojok.co/tag/kereta-api/
 https://mojok.co/tag/kerja-domestik/
 https://mojok.co/tag/kerja-pengasuhan/
 https://mojok.co/tag/kesadaran-politik-gen-z/
+https://mojok.co/tag/kesehatan-perempuan/
 https://mojok.co/tag/kesejahteraan-guru/
 https://mojok.co/tag/kesetaraan-gender/
 https://mojok.co/tag/kisah-inspiratif/
@@ -15599,6 +15604,7 @@ https://mojok.co/tag/kursus-surakarta/
 https://mojok.co/tag/lagu-paud/
 https://mojok.co/tag/lhkpn/
 https://mojok.co/tag/liburan-akhir-tahun-jogja/
+https://mojok.co/tag/lingkungan-kerja/
 https://mojok.co/tag/lpk-surakarta/
 https://mojok.co/tag/lulusan-ppg/
 https://mojok.co/tag/mahasiswa-kampus-ut-yogyakarta/
@@ -15655,11 +15661,13 @@ https://mojok.co/tag/pilihan-redaksi/
 https://mojok.co/tag/pinjaman-online/
 https://mojok.co/tag/pinjol/
 https://mojok.co/tag/pltsa-putri-cempo/
+https://mojok.co/tag/pms/
 https://mojok.co/tag/pns/
 https://mojok.co/tag/polisi/
 https://mojok.co/tag/politik/
 https://mojok.co/tag/prambanan/
 https://mojok.co/tag/prestasi-como/
+https://mojok.co/tag/produktivitas-kerja/
 https://mojok.co/tag/proyek-panas-bumi-jenawi/
 https://mojok.co/tag/pspe-jenawi/
 https://mojok.co/tag/pt-kai/
@@ -15675,10 +15683,12 @@ https://mojok.co/tag/ruu-perampasan-aset/
 https://mojok.co/tag/sarjana-ugm/
 https://mojok.co/tag/satpam-ugm/
 https://mojok.co/tag/seni-jogja/
+https://mojok.co/tag/siklus-infradian/
 https://mojok.co/tag/soloku-digdoyo/
 https://mojok.co/tag/spesifikasi-toyota-rush-2026/
 https://mojok.co/tag/sri-sultan-hamengku-buwono-x/
 https://mojok.co/tag/standar-gandar/
+https://mojok.co/tag/stigma-perempuan/
 https://mojok.co/tag/structure-of-sympathy/
 https://mojok.co/tag/swara-prambanan/
 https://mojok.co/tag/tektok-gunung/
@@ -15941,6 +15951,7 @@ https://mojok.co/wp-content/uploads/2026/12/Toyota-Rush-2026-bikin-kecewa-tapi-t
 https://mojok.co/wp-content/uploads/2026/12/YMYMYM_Cover-Front_1800x1800.jpg
 https://mojok.co/wp-content/uploads/2026/12/YUD2221-scaled.jpg
 https://mojok.co/wp-content/uploads/2026/12/cover-1.webp
+https://mojok.co/wp-content/uploads/2026/12/nyeri-nyeri-aduh-mojok.jpg
 https://mojok.co/wp-content/uploads/2026/12/rumah-sakit-syariah.jpg
 https://t.me/share/url?url=https%3A%2F%2Fmojok.co%2Fesai%2Fhoaks-mayjen-fuad%2F&text=Mayjen+Fuad+dan+Novel+1984%3A+Bagaimana+Sosok+Rekaan+Bisa+Dianggap+Nyata
 https://t.me/share/url?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fulasan-film-your-mother-your-mother-your-mother%2F&text=Your+Mother+Your+Mother+Your+Mother%3A+Saat+Kerja+Pengasuhan+Jauh+Lebih+Sulit+daripada+Membunuh
@@ -15989,6 +16000,7 @@ https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fhujan-ringroad-kesialan-warga-jogja-yang-harus-dihadapi%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fkantor-adalah-keluarga-hanya-omong-kosong-atasan-toksik%2F
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fperempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fotomojok%2Fhonda-beat-jadi-investasi-itu-pikiran-aneh-dan-terlalu-naif%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fotomojok%2Ftoyota-rush-2026-bikin-kecewa-tapi-tetap-raja-lsuv-indonesia%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fpojokan%2Fpanduan-wisata-jogja-akhir-tahun-2026%2F
@@ -16025,19 +16037,7 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fgaji-t
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fhujan-ringroad-kesialan-warga-jogja-yang-harus-dihadapi%2F&text=Hujan+dan+Ringroad%2C+Seporsi+Kesialan+Orang+Jogja+yang+Harus+Ditelan+Mentah-mentah
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fjalan-godean-jalur-neraka-penglajon-kulon-progo-jogja%2F&text=Beratnya+Menjadi+Penglajon+Kulon+Progo+%E2%80%93+Jogja+Melewati+Jalan+Godean%2C+Jalur+Neraka+bagi+Mereka+yang+Cupu+dan+Lemah+Iman
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fkantor-adalah-keluarga-hanya-omong-kosong-atasan-toksik%2F&text=%26%238220%3BKantor+Adalah+Keluarga%26%238221%3B+Hanya+Omong+Kosong%2C+Isinya+Atasan+Toksik+dan+Beban+Kerja+yang+Tidak+Masuk+Akal
+https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fperempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah%2F&text=Nasib+Perempuan+PMS%3A+Dituntut+Profesional+Sesuai+Standar+Laki-laki+agar+Tak+Dicap+Penuh+Drama+di+Kantor
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Fhonda-beat-jadi-investasi-itu-pikiran-aneh-dan-terlalu-naif%2F&text=Honda+Beat+memang+motor+yang+menyenangkan%2C+tapi+menganggap+Honda+Beat+sebagai+cara+berhemat+sekaligus+investasi+adalah+pikiran+aneh+dan+terlalu+naif
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Ftoyota-rush-2026-bikin-kecewa-tapi-tetap-raja-lsuv-indonesia%2F&text=Fans+kecewa+berat%2C+setelah+menunggu+bertahun-tahun%2C+Toyota+Rush+2026+cuma+dapat+make-up+doang%2C+padahal+mobil+yang+orang+bilang+jadul+ini+diam-diam+masih+jadi+raja+LSUV+di+indonesia
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fpojokan%2Fpanduan-wisata-jogja-akhir-tahun-2026%2F&text=Wisata+Jogja+akhir+tahun+2026%3A+Panduan+lengkap+buat+yang+belum+pernah+berwisata+dan+menghabiskan+akhir+tahun+di+jogja
-https://mojok.co/liputan/urban/perempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah/
-https://mojok.co/awam/5-fakta-doctor-doom-villain-marvel-yang-kecerdasannya-bisa-menandingi-tony-stark/
-https://mojok.co/tag/feminisme/
-https://mojok.co/tag/lingkungan-kerja/
-https://mojok.co/tag/pms/
-https://mojok.co/tag/stigma-perempuan/
-https://mojok.co/tag/siklus-infradian/
-https://mojok.co/tag/produktivitas-kerja/
-https://mojok.co/wp-content/uploads/2026/12/nyeri-nyeri-aduh-mojok.jpg
-https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fperempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah%2F&text=Nasib+Perempuan+PMS%3A+Dituntut+Profesional+Sesuai+Standar+Laki-laki+agar+Tak+Dicap+Penuh+Drama+di+Kantor
-https://mojok.co/tag/kesehatan-perempuan/
-https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fperempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah%2F
-https://api.whatsapp.com/send?text=Nasib+Perempuan+PMS%3A+Dituntut+Profesional+Sesuai+Standar+Laki-laki+agar+Tak+Dicap+Penuh+Drama+di+Kantor+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fperempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah%2F
