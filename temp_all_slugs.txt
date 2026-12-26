@@ -1,4 +1,5 @@
 https://api.whatsapp.com/send?text=%26%238220%3BKantor+Adalah+Keluarga%26%238221%3B+Hanya+Omong+Kosong%2C+Isinya+Atasan+Toksik+dan+Beban+Kerja+yang+Tidak+Masuk+Akal+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fkantor-adalah-keluarga-hanya-omong-kosong-atasan-toksik%2F
+https://api.whatsapp.com/send?text=100+Tahun+Tak+Berhenti+Keluarkan+Uap+Panas+Bumi%2C+Sumur+di+Kamojang+Akhirnya+Mendapat+Gelar+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fsumur-kamojang-3-kini-jadi-cagar-budaya-nasional%2F
 https://api.whatsapp.com/send?text=5+Kesalahan+Umum+yang+Bikin+Saya+Kena+%26%238216%3Bhihu%26%238217%3B+di+Kantor+Imigrasi+Saat+Buat+Paspor+untuk+Pertama+Kali+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2F5-kesalahan-umum-saat-buat-paspor-pertama-kali%2F
 https://api.whatsapp.com/send?text=67+Mahasiswa+UMY+Belajar+Jadi+Kritikus+Film+Lewat+Video+Esai+-+https%3A%2F%2Fmojok.co%2Fkilas%2F67-mahasiswa-umy-belajar-jadi-kritikus-film-lewat-video-esai%2F
 https://api.whatsapp.com/send?text=A+Decade+Of+Change%3A+Perjalanan+Sepuluh+Tahun+YATS+Colony+yang+Tidak+Hanya+Menjadi+Tempat+Singgah+di+Jogja+-+https%3A%2F%2Fmojok.co%2Fkilas%2Fperjalanan-satu-dekade-yats-colony-jogja%2F
@@ -34,6 +35,7 @@ https://api.whatsapp.com/send?text=Literasi+AI%3A+Pengetahuan%2C+Kecakapan%2C+da
 https://api.whatsapp.com/send?text=Mayjen+Fuad+dan+Novel+1984%3A+Bagaimana+Sosok+Rekaan+Bisa+Dianggap+Nyata+-+https%3A%2F%2Fmojok.co%2Fesai%2Fhoaks-mayjen-fuad%2F
 https://api.whatsapp.com/send?text=Memang+Ada+Masalah+Apa+Jika+Penulis+Berkarya+dengan+Bantuan+AI%3F+-+https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fapa-yang-salah-jika-penulis-berkarya-dengan-bantuan-ai%2F
 https://api.whatsapp.com/send?text=Menginap+di+Kaliurang%2C+Menjauh+dari+Keramaian+Wisata+Jogja+demi+Udara+Sejuk+dan+Pengalaman+yang+Tak+Medioker+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fharian%2Fpengalaman-menginap-di-kaliurang-sensasi-menjauh-dari-wisata-jogja%2F
+https://api.whatsapp.com/send?text=Merasakan+Hangat+Malam+Natal+Sebagai+Petugas+Parkir+Gereja+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fpengalaman-menjadi-petugas-parkir-gereja-ketika-malam-natal%2F
 https://api.whatsapp.com/send?text=Nasib+Perempuan+PMS%3A+Dituntut+Profesional+Sesuai+Standar+Laki-laki+agar+Tak+Dicap+Penuh+Drama+di+Kantor+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fperempuan-pms-dicap-drama-padahal-sistem-kerjanya-tak-ramah%2F
 https://api.whatsapp.com/send?text=Nongkrong+di+RS+demi+Merawat+Syukur%3A+Temukan+Makna+Hidup+dan+Arti+Cinta+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fharian%2Fmenemukan-makna-hidup-dari-hobi-nongkrong-di-rs%2F
 https://api.whatsapp.com/send?text=Paradoks+Anak+Muda+di+Desa%3A+Terlalu+Miskin+untuk+Membeli+Rumah+namun+Masih+Masuk+Akal+untuk+Tidak+Berhenti+Nge-Slot+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fanak-muda-desa-miskin-beli-rumah-sulit-berhenti-judol%2F
@@ -82,6 +84,7 @@ https://mojok.co/awam/4-hal-yang-perlu-diketahui-sebelum-nonton-avengers-doomsda
 https://mojok.co/awam/5-contoh-kasus-wakil-presiden-di-dunia-yang-pernah-mengundurkan-diri/
 https://mojok.co/awam/5-fakta-doctor-doom-villain-marvel-yang-kecerdasannya-bisa-menandingi-tony-stark/
 https://mojok.co/awam/5-merek-mobil-listrik-paling-laris-di-ndonesia/
+https://mojok.co/awam/5-tempat-ngopi-di-jogja-buka-24-jam-buat-nugas-nongkrong/
 https://mojok.co/awam/5-tokoh-yang-punya-potensi-jadi-wapres-pengganti-gibran/
 https://mojok.co/awam/6-aplikasi-ai-populer-selain-chatgpt/
 https://mojok.co/awam/7-film-marvel-yang-sebaiknya-ditonton-sebelum-avengers-doomsday/
@@ -171,6 +174,7 @@ https://mojok.co/awam/gaya-komunikasi-presiden-indonesia-dari-era-soekarno-hingg
 https://mojok.co/awam/gemini-titanium-model-ai-ahli-keamanan-siber/
 https://mojok.co/awam/generasi-alpha-dan-beta-generasi-yang-lahir-jauh-setelah-orba/
 https://mojok.co/awam/gta-vi-bukan-untuk-anak-kenali-batas-usia-jenis-rating-game/
+https://mojok.co/awam/gta-vi-raih-game-of-the-year-2026-sejarah-dan-daftar-pemenang-goty-tiap-tahun/
 https://mojok.co/awam/gus-baha-profil-ulama-tafsir-asal-rembang-dan-perjalanan-dakwahnya/
 https://mojok.co/awam/hal-menyenangkan-menteri-purbaya-saat-bertugas-di-kemenkeu/
 https://mojok.co/awam/harga-perangkat-biaya-langganan-starlink-di-indonesia/
@@ -9265,6 +9269,7 @@ https://mojok.co/liputan/catatan/pengalaman-belanja-di-pasar-seni-ubud-bali-yang
 https://mojok.co/liputan/catatan/pengalaman-hidup-prihatin-demi-nonton-konser-musik/
 https://mojok.co/liputan/catatan/pengalaman-katrok-orang-desa-beli-es-krim-tempo-gelato/
 https://mojok.co/liputan/catatan/pengalaman-memalukan-pertama-kali-mengendarai-yamaha-mio/
+https://mojok.co/liputan/catatan/pengalaman-menjadi-petugas-parkir-gereja-ketika-malam-natal/
 https://mojok.co/liputan/catatan/pengalaman-pertama-ke-jakarta-kena-tipu/
 https://mojok.co/liputan/catatan/pengalaman-sial-di-taman-remaja-surabaya/
 https://mojok.co/liputan/catatan/pengalaman-tak-menyenangkan-saat-ke-semarang/
@@ -9968,6 +9973,7 @@ https://mojok.co/liputan/jagat/proyek-bioenergi-kayu-di-jawa-langgengkan-praktik
 https://mojok.co/liputan/jagat/restorasi-sungai-sumber-mata-air-agar-tidak-dilanda-kekeringan/
 https://mojok.co/liputan/jagat/rocktalks-konflik-ekologis-ruang-hidup-solo-raya/
 https://mojok.co/liputan/jagat/siswa-di-palangka-raya-tetap-semangat-belajar-di-tengah-karhutla-kalimantan/
+https://mojok.co/liputan/jagat/sumur-kamojang-3-kini-jadi-cagar-budaya-nasional/
 https://mojok.co/liputan/jagat/tanpa-gerakan-menanam-pohon-di-muria-warga-tak-bisa-hidup/
 https://mojok.co/liputan/jagat/titik-lemah-penanganan-karhutla-saat-orang-sengaja-picu-kebakaran-hutan/
 https://mojok.co/liputan/jagat/umbul-brintik-klaten-jadi-harapan-warga-untuk-sembuh/
@@ -15591,6 +15597,7 @@ https://mojok.co/tag/bulu-tangkis/
 https://mojok.co/tag/bunda-paud-surakarta/
 https://mojok.co/tag/buruh-wisata/
 https://mojok.co/tag/caffino/
+https://mojok.co/tag/cagar-budaya/
 https://mojok.co/tag/candi-prambanan/
 https://mojok.co/tag/cara-bikin-paspor/
 https://mojok.co/tag/cara-membedakan-konten-ai/
@@ -15624,7 +15631,9 @@ https://mojok.co/tag/dpc-pdi-perjuangan/
 https://mojok.co/tag/driver-perempuan/
 https://mojok.co/tag/driver-shopeefood/
 https://mojok.co/tag/empat-kata-ajaib/
+https://mojok.co/tag/energi-bersih/
 https://mojok.co/tag/energi-panas-bumi/
+https://mojok.co/tag/energi-terbarukan/
 https://mojok.co/tag/es-kopi/
 https://mojok.co/tag/esai/
 https://mojok.co/tag/ethics-of-care/
@@ -15642,6 +15651,7 @@ https://mojok.co/tag/gen-z-melek-politik/
 https://mojok.co/tag/gen-z/
 https://mojok.co/tag/geotermal-gunung-lawu/
 https://mojok.co/tag/geotermal-tawangmangu/
+https://mojok.co/tag/gereja/
 https://mojok.co/tag/godean/
 https://mojok.co/tag/gor-sampang/
 https://mojok.co/tag/gor-ubed-arena/
@@ -15692,6 +15702,7 @@ https://mojok.co/tag/judi-online/
 https://mojok.co/tag/judol/
 https://mojok.co/tag/kai-daop-6-yogyakarta/
 https://mojok.co/tag/kaliurang/
+https://mojok.co/tag/kamojang/
 https://mojok.co/tag/kampung-jatirejo/
 https://mojok.co/tag/kampus-ut/
 https://mojok.co/tag/kantor-imigrasi/
@@ -15759,6 +15770,7 @@ https://mojok.co/tag/madura/
 https://mojok.co/tag/mahasiswa-kampus-ut-yogyakarta/
 https://mojok.co/tag/mahershala-ali/
 https://mojok.co/tag/makanan-kaliurang/
+https://mojok.co/tag/malam-natal/
 https://mojok.co/tag/male-gaze/
 https://mojok.co/tag/malioboro/
 https://mojok.co/tag/mayjend-fuad/
@@ -15766,8 +15778,10 @@ https://mojok.co/tag/mbah-carik/
 https://mojok.co/tag/melatih-ai/
 https://mojok.co/tag/mendaki-musim-hujan/
 https://mojok.co/tag/menulis-dengan-ai/
+https://mojok.co/tag/merayakan-natal/
 https://mojok.co/tag/minuman-rempah/
 https://mojok.co/tag/mirwan-suwarso/
+https://mojok.co/tag/misa-natal/
 https://mojok.co/tag/mobil-keluarga/
 https://mojok.co/tag/mohammad-zaki-ubaidillah/
 https://mojok.co/tag/mojokerto/
@@ -15777,6 +15791,8 @@ https://mojok.co/tag/motor-bebek/
 https://mojok.co/tag/motor-honda/
 https://mojok.co/tag/murray-smith/
 https://mojok.co/tag/musim-liburan/
+https://mojok.co/tag/natal-2027/
+https://mojok.co/tag/natal-di-gereja/
 https://mojok.co/tag/natal/
 https://mojok.co/tag/nataru-jogja/
 https://mojok.co/tag/nataru/
@@ -15819,11 +15835,13 @@ https://mojok.co/tag/penyintas-kanker/
 https://mojok.co/tag/penyintas-konflik/
 https://mojok.co/tag/penyitaan-aset/
 https://mojok.co/tag/perayaan-hari-ibu/
+https://mojok.co/tag/perayaan-natal/
 https://mojok.co/tag/perempuan-berdaya/
 https://mojok.co/tag/perempuan-jogja/
 https://mojok.co/tag/perjuangan-orang-tua/
 https://mojok.co/tag/perjuangan-ruang-hidup/
 https://mojok.co/tag/pertamina/
+https://mojok.co/tag/pge/
 https://mojok.co/tag/phk/
 https://mojok.co/tag/pilihan-redaksi/
 https://mojok.co/tag/pinjaman-online/
@@ -15873,7 +15891,9 @@ https://mojok.co/tag/standar-gandar/
 https://mojok.co/tag/stasiun-lempuyangan/
 https://mojok.co/tag/stigma-perempuan/
 https://mojok.co/tag/structure-of-sympathy/
+https://mojok.co/tag/sumur-kmj-3/
 https://mojok.co/tag/swara-prambanan/
+https://mojok.co/tag/swasembada-energi/
 https://mojok.co/tag/syarat-paspor/
 https://mojok.co/tag/tarif-parkir-stasiun-lempuyangan/
 https://mojok.co/tag/tektok-gunung/
@@ -15887,6 +15907,7 @@ https://mojok.co/tag/toyota-rush-2026-facelift/
 https://mojok.co/tag/toyota-rush-2026/
 https://mojok.co/tag/toyota-rush/
 https://mojok.co/tag/tpa-putri-cempo/
+https://mojok.co/tag/transisi-energi/
 https://mojok.co/tag/ubed-academy/
 https://mojok.co/tag/ubed/
 https://mojok.co/tag/ugm/
@@ -16150,7 +16171,9 @@ https://mojok.co/wp-content/uploads/2026/12/PT-KAI-melakukan-apel-untuk-menyambu
 https://mojok.co/wp-content/uploads/2026/12/Panduan-lengkap-wisata-Jogja-akhir-tahun-2026-MOJOK.CO_.webp
 https://mojok.co/wp-content/uploads/2026/12/Paspor_indonesia-1.jpg
 https://mojok.co/wp-content/uploads/2026/12/Pelajaran-Natal-untuk-Para-Penguasa-yang-Terlalu-Mencintai-Jabatannya.jpg
+https://mojok.co/wp-content/uploads/2026/12/Pengalaman-Menjadi-Petugas-Parkir-Gereja-ketika-Malam-Natal.webp
 https://mojok.co/wp-content/uploads/2026/12/Perempuan-Subjek-Pembangunan.webp
+https://mojok.co/wp-content/uploads/2026/12/Peringatan-100-Tahun-Panas-Bumi-Indonesia-1.webp
 https://mojok.co/wp-content/uploads/2026/12/Pertamina-Siagakan-267-SPBU-dan-19-Motoris-Pengantar-BBM-di-Jateng-DIY-Selama-Nataru.webp
 https://mojok.co/wp-content/uploads/2026/12/Polisi-Demonstran-dan-Seni-Mengelola-Konflik.jpg
 https://mojok.co/wp-content/uploads/2026/12/Sebentar-Lagi-Hari-Ibu-tapi-Kapan-Ibu-Benar-Benar-Mendapat-Hari-Libur.jpeg
@@ -16209,6 +16232,7 @@ https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fcomo-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fderita-menjadi-lelaki-kesepian-di-hari-ibu%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fkonten-animasi-ai-di-medsos-absurd-tapi-bius-orang-buat-nonton%2F
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fpengalaman-menjadi-petugas-parkir-gereja-ketika-malam-natal%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fulasan-film-your-mother-your-mother-your-mother%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fbelajar-sepanjang-hayat-ala-dosen-universitas-terbuka%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fcara-universitas-terbuka-yogyakarta-tetap-eksis-di-kota-pelajar%2F
@@ -16225,6 +16249,7 @@ https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fharian%2Fpengalaman-menginap-di-kaliurang-sensasi-menjauh-dari-wisata-jogja%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fpemulung-putri-cempo-terancam-kehilangan-penghidupan%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fpenolakan-geotermal-gunung-lawu-jenawi%2F
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fsumur-kamojang-3-kini-jadi-cagar-budaya-nasional%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fkabar%2Fbayi-hingga-lansia-korban-konflik-papua-tiba-diy%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fkabar%2Fdpc-pdi-perjuangan-sleman-buka-posko-aduan-desil-untuk-warga%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fkabar%2Fuu-perampasan-aset-risiko-salah-sasaran%2F
@@ -16268,6 +16293,7 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2F5-ke
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fcomo-memberi-pesan-kehidupan-ada-yang-tidak-bisa-dibeli-oleh-uang%2F&text=Como+Memberi+Pesan+Kehidupan%3A+Ada+yang+Tidak+Bisa+Dibeli+oleh+Uang
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fderita-menjadi-lelaki-kesepian-di-hari-ibu%2F&text=Derita+Anak+Lelaki+di+Hari+Ibu%3A+Menjadi+Lelaki+Kesepian+dan+Menyesal+Tidak+Pernah+Dekat+dengan+Ibu
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fkonten-animasi-ai-di-medsos-absurd-tapi-bius-orang-buat-nonton%2F&text=Konten+Animasi+AI+di+Medsos+Punya+Alur+Cerita+Absurd+dan+Ngelantur+tapi+Bius+Orang+buat+Nonton+Terus-terusan%2C+Dari+Legenda+Ngawi+Selatan+hingga+Desa+di+Atas+Ulat+Berjalan
+https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fpengalaman-menjadi-petugas-parkir-gereja-ketika-malam-natal%2F&text=Merasakan+Hangat+Malam+Natal+Sebagai+Petugas+Parkir+Gereja
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fulasan-film-your-mother-your-mother-your-mother%2F&text=Your+Mother+Your+Mother+Your+Mother%3A+Saat+Kerja+Pengasuhan+Jauh+Lebih+Sulit+daripada+Membunuh
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fbelajar-sepanjang-hayat-ala-dosen-universitas-terbuka%2F&text=Belajar+Sepanjang+Hayat+ala+Dosen+UT%3A+Mengajar+Mahasiswa+Sekaligus+Menimba+Ilmu+dari+Mereka
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Feksplor%2Fcara-universitas-terbuka-yogyakarta-tetap-eksis-di-kota-pelajar%2F&text=Dikepung+Kampus+Besar+di+Kota+Pelajar%2C+Universitas+Terbuka+Yogyakarta+Punya+Cara+Sendiri+Menarik+Mahasiswa
@@ -16284,6 +16310,7 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fharian%2Fmenem
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fharian%2Fpengalaman-menginap-di-kaliurang-sensasi-menjauh-dari-wisata-jogja%2F&text=Menginap+di+Kaliurang%2C+Menjauh+dari+Keramaian+Wisata+Jogja+demi+Udara+Sejuk+dan+Pengalaman+yang+Tak+Medioker
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fpemulung-putri-cempo-terancam-kehilangan-penghidupan%2F&text=Dulu+Petani%2C+Terpaksa+Jadi+Pemulung%2C+Kini+Warga+Putri+Cempo+Terancam+Kehilangan+Penghidupan+Lagi
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fpenolakan-geotermal-gunung-lawu-jenawi%2F&text=Satu+Dekade+Menolak+Geotermal%2C+Warga+Lereng+Lawu+Belum+Bisa+Bernapas+Lega
+https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fsumur-kamojang-3-kini-jadi-cagar-budaya-nasional%2F&text=100+Tahun+Tak+Berhenti+Keluarkan+Uap+Panas+Bumi%2C+Sumur+di+Kamojang+Akhirnya+Mendapat+Gelar
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fkabar%2Fbayi-hingga-lansia-korban-konflik-papua-tiba-diy%2F&text=Pulang+dari+Konflik+Papua%3A+Bayi+hingga+Lansia+Tiba+di+DIY+dan+Mengungsi+di+Shelter
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fkabar%2Fdpc-pdi-perjuangan-sleman-buka-posko-aduan-desil-untuk-warga%2F&text=Warga+Sleman+Keluhkan+Perubahan+Data+Desil%2C+PDI+Perjuangan+Sleman+Buka+Posko+Pengaduan+dan+Pendampingan+Sanggah+Desil
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fkabar%2Fuu-perampasan-aset-risiko-salah-sasaran%2F&text=UU+Perampasan+Aset+dan+Risiko+Salah+Sasaran%3A+Pengusaha+hingga+Keluarga+Bisa+Jadi+Korban
@@ -16302,30 +16329,3 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Fhonda-beat-ja
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Fsewa-innova-reborn-di-jogja-buat-nataru%2F&text=Sewa+Innova+Reborn+di+Jogja+buat+Nataru%3F+Kalau+ada%2C+nggak+usah+mikir+dua+kali
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Ftoyota-rush-2026-bikin-kecewa-tapi-tetap-raja-lsuv-indonesia%2F&text=Fans+kecewa+berat%2C+setelah+menunggu+bertahun-tahun%2C+Toyota+Rush+2026+cuma+dapat+make-up+doang%2C+padahal+mobil+yang+orang+bilang+jadul+ini+diam-diam+masih+jadi+raja+LSUV+di+indonesia
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fpojokan%2Fpanduan-wisata-jogja-akhir-tahun-2026%2F&text=Wisata+Jogja+akhir+tahun+2026%3A+Panduan+lengkap+buat+yang+belum+pernah+berwisata+dan+menghabiskan+akhir+tahun+di+jogja
-https://mojok.co/awam/gta-vi-raih-game-of-the-year-2026-sejarah-dan-daftar-pemenang-goty-tiap-tahun/
-https://mojok.co/awam/5-tempat-ngopi-di-jogja-buka-24-jam-buat-nugas-nongkrong/
-https://mojok.co/liputan/catatan/pengalaman-menjadi-petugas-parkir-gereja-ketika-malam-natal/
-https://mojok.co/liputan/jagat/sumur-kamojang-3-kini-jadi-cagar-budaya-nasional/
-https://mojok.co/tag/malam-natal/
-https://mojok.co/tag/merayakan-natal/
-https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fpengalaman-menjadi-petugas-parkir-gereja-ketika-malam-natal%2F
-https://mojok.co/tag/perayaan-natal/
-https://mojok.co/tag/misa-natal/
-https://mojok.co/tag/natal-di-gereja/
-https://mojok.co/tag/natal-2027/
-https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fpengalaman-menjadi-petugas-parkir-gereja-ketika-malam-natal%2F&text=Merasakan+Hangat+Malam+Natal+Sebagai+Petugas+Parkir+Gereja
-https://api.whatsapp.com/send?text=Merasakan+Hangat+Malam+Natal+Sebagai+Petugas+Parkir+Gereja+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fpengalaman-menjadi-petugas-parkir-gereja-ketika-malam-natal%2F
-https://mojok.co/wp-content/uploads/2026/12/Pengalaman-Menjadi-Petugas-Parkir-Gereja-ketika-Malam-Natal.webp
-https://mojok.co/tag/gereja/
-https://mojok.co/tag/energi-terbarukan/
-https://mojok.co/tag/kamojang/
-https://mojok.co/wp-content/uploads/2026/12/Peringatan-100-Tahun-Panas-Bumi-Indonesia-1.webp
-https://mojok.co/tag/pge/
-https://mojok.co/tag/energi-bersih/
-https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fsumur-kamojang-3-kini-jadi-cagar-budaya-nasional%2F
-https://api.whatsapp.com/send?text=100+Tahun+Tak+Berhenti+Keluarkan+Uap+Panas+Bumi%2C+Sumur+di+Kamojang+Akhirnya+Mendapat+Gelar+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fsumur-kamojang-3-kini-jadi-cagar-budaya-nasional%2F
-https://mojok.co/tag/cagar-budaya/
-https://mojok.co/tag/sumur-kmj-3/
-https://mojok.co/tag/swasembada-energi/
-https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fjagat%2Fsumur-kamojang-3-kini-jadi-cagar-budaya-nasional%2F&text=100+Tahun+Tak+Berhenti+Keluarkan+Uap+Panas+Bumi%2C+Sumur+di+Kamojang+Akhirnya+Mendapat+Gelar
-https://mojok.co/tag/transisi-energi/
