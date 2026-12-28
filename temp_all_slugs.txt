@@ -53,6 +53,7 @@ https://api.whatsapp.com/send?text=Satu+Dekade+Menolak+Geotermal%2C+Warga+Lereng
 https://api.whatsapp.com/send?text=Sebentar+Lagi+Hari+Ibu%2C+tapi+Kapan+Ibu+Benar-Benar+Mendapat+Hari+Libur%3F+-+https%3A%2F%2Fmojok.co%2Fesai%2Fhari-ibu-ibu-rumah-tangga-tak-punya-hari-libur%2F
 https://api.whatsapp.com/send?text=Sembilan+Naga%3A+Sebuah+Istilah+yang+Bermasalah+-+https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fasal-usul-istilah-sembilan-naga-konglomerat-indonesia-yang-bermasalah%2F
 https://api.whatsapp.com/send?text=Sewa+Innova+Reborn+di+Jogja+buat+Nataru%3F+Kalau+ada%2C+nggak+usah+mikir+dua+kali+-+https%3A%2F%2Fmojok.co%2Fotomojok%2Fsewa-innova-reborn-di-jogja-buat-nataru%2F
+https://api.whatsapp.com/send?text=Surat+Buat+Habib+Husein%3A+Benarkah+AI+Membahayakan+Daya+Berpikir+Kita%3F+-+https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fsurat-buat-habib-husein-benarkah-ai-merusak-daya-pikir-kita%2F
 https://api.whatsapp.com/send?text=Swara+Prambanan+2026+Hadirkan+Pamungkas+dan+Astrid+pada+Malam+Tahun+Baru+-+https%3A%2F%2Fmojok.co%2Fkilas%2Fswara-prambanan-2026-hadirkan-pamungkas%2F
 https://api.whatsapp.com/send?text=Tiket+Kereta+Api+Favorit+dari+Jogja+dan+Solo+Mulai+Diburu%2C+KAI+Siapkan+9+Perjalanan+Tambahan+saat+Nataru+-+https%3A%2F%2Fmojok.co%2Fkilas%2Ftiket-kereta-api-favorit-dari-jogja-dan-solo%2F
 https://api.whatsapp.com/send?text=Tinggalkan+Mimpi+Jadi+ASN+demi+Jadi+TKW+di+Taiwan%3A+Hidup+Lebih+Sejahtera+meski+Dihina+di+Desa+-+https%3A%2F%2Fmojok.co%2Fliputan%2Furban%2Fgaji-tkw-di-taiwan-jauh-melampaui-guru-pns-indonesia%2F
@@ -359,6 +360,7 @@ https://mojok.co/awam/tips-menghadapi-sidang-skripsi-dan-menghadapi-pertanyaan-d
 https://mojok.co/awam/tips-pendakian-tektok-untuk-pemula/
 https://mojok.co/awam/tugas-wewenang-danantara/
 https://mojok.co/awam/universitas-nahdlatul-ulama-kira-kira-cocok-untuk-siapa-saja-pertimbangkan-sebelum-mendaftar/
+https://mojok.co/awam/urgensi-reshuffle-kabinet-itu-evaluasi-kinerja-atau-bagi-bagi-kursi/
 https://mojok.co/awam/urutan-5-film-avengers-dari-masa-ke-masa-hingga-doomsday/
 https://mojok.co/awam/urutan-pangkat-tni-dari-yang-terendah-sampai-tertinggi/
 https://mojok.co/awam/vasektomi-pada-pria-dan-hal-yang-perlu-dipahami/
@@ -2235,6 +2237,7 @@ https://mojok.co/esai/kepsuk/siapa-yang-diuntungkan-dan-dirugikan-oleh-nurhadi-a
 https://mojok.co/esai/kepsuk/siapakah-pemimpin-surabaya-2020/
 https://mojok.co/esai/kepsuk/siapakah-yang-seharusnya-membiayai-pernikahan/
 https://mojok.co/esai/kepsuk/siapkah-jika-kita-sakit-dalam-waktu-panjang/
+https://mojok.co/esai/kepsuk/surat-buat-habib-husein-benarkah-ai-merusak-daya-pikir-kita/
 https://mojok.co/esai/kepsuk/surat-untuk-agus-mulyadi-soal-teknis-rencanamu-menikah/
 https://mojok.co/esai/kepsuk/surat-untuk-virus-corona/
 https://mojok.co/esai/kepsuk/tamatkah-karier-politik-ganjar-pranowo/
@@ -15601,6 +15604,7 @@ https://mojok.co/tag/bassam-tariq/
 https://mojok.co/tag/bbm/
 https://mojok.co/tag/beat/
 https://mojok.co/tag/beban-kerja/
+https://mojok.co/tag/belajar-filsafat/
 https://mojok.co/tag/beli-rumah-di-sleman/
 https://mojok.co/tag/beli-rumah/
 https://mojok.co/tag/beras-kencur/
@@ -15635,6 +15639,7 @@ https://mojok.co/tag/cuti-karyawan/
 https://mojok.co/tag/daster-perempuan/
 https://mojok.co/tag/daster/
 https://mojok.co/tag/data-kesejahteraan/
+https://mojok.co/tag/daya-pikir-manusia/
 https://mojok.co/tag/demokrasi/
 https://mojok.co/tag/demonstrasi/
 https://mojok.co/tag/depot-jamu-jogja/
@@ -15682,6 +15687,7 @@ https://mojok.co/tag/graduasi-bansos/
 https://mojok.co/tag/gril-toyota-rush-2026/
 https://mojok.co/tag/guru-magang/
 https://mojok.co/tag/guru-pendamping-pembelajaran/
+https://mojok.co/tag/habib-husein/
 https://mojok.co/tag/hak-cipta-penerbit/
 https://mojok.co/tag/hak-karyawan/
 https://mojok.co/tag/hak-kepemilikan-aset/
@@ -15712,6 +15718,7 @@ https://mojok.co/tag/industri-buku/
 https://mojok.co/tag/influencer-tiktok/
 https://mojok.co/tag/injourney/
 https://mojok.co/tag/innova-reborn/
+https://mojok.co/tag/intelektualitas/
 https://mojok.co/tag/ironi-hari-ibu/
 https://mojok.co/tag/jadah-tempe-mbah-carik/
 https://mojok.co/tag/jadah-tempe/
@@ -15888,6 +15895,7 @@ https://mojok.co/tag/pinjaman-online/
 https://mojok.co/tag/pinjol/
 https://mojok.co/tag/pkh/
 https://mojok.co/tag/platform-ai/
+https://mojok.co/tag/plato/
 https://mojok.co/tag/pltsa-putri-cempo/
 https://mojok.co/tag/pms/
 https://mojok.co/tag/pns/
@@ -16239,6 +16247,7 @@ https://mojok.co/wp-content/uploads/2026/12/Ubed_Badminton_Arena_.webp
 https://mojok.co/wp-content/uploads/2026/12/Ubed_Badminton_Arena_2.webp
 https://mojok.co/wp-content/uploads/2026/12/YMYMYM_Cover-Front_1800x1800.jpg
 https://mojok.co/wp-content/uploads/2026/12/YUD2221-scaled.jpg
+https://mojok.co/wp-content/uploads/2026/12/benarkah-ai-merusak-daya-pikir.webp
 https://mojok.co/wp-content/uploads/2026/12/cover-1.webp
 https://mojok.co/wp-content/uploads/2026/12/figur-ubed.webp
 https://mojok.co/wp-content/uploads/2026/12/istilah-sembilan-naga-konglomerat-indonesia.webp
@@ -16271,6 +16280,7 @@ https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fkep
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fkasus-anthropic-vs-penerbit-harry-potter-ai-hak-cipta-masa-depan-buku%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Flatihlah-ai-anda-sebagaimana-melatih-otak-dan-otot-anda%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fliterasi-ai-pengetahuan-kecakapan-dan-tanggung-jawab%2F
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fsurat-buat-habib-husein-benarkah-ai-merusak-daya-pikir-kita%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fpelajaran-natal-untuk-para-penguasa-yang-terlalu-mencintai-jabatannya%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fpohon-natal-ironi-kebakaran-hutan%2F
 https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fpolisi-demonstran-dan-seni-mengelola-konflik%2F
@@ -16337,6 +16347,7 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fchatgpt-
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fkasus-anthropic-vs-penerbit-harry-potter-ai-hak-cipta-masa-depan-buku%2F&text=Kasus+Anthropic+dan+Penerbit+Harry+Potter%3A+Memahami+AI%2C+Hak+Cipta%2C+dan+Masa+Depan+Industri+Perbukuan
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Flatihlah-ai-anda-sebagaimana-melatih-otak-dan-otot-anda%2F&text=Latihlah+AI+Anda+Sebagaimana+Melatih+Otak+dan+Otot+Anda
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fliterasi-ai-pengetahuan-kecakapan-dan-tanggung-jawab%2F&text=Literasi+AI%3A+Pengetahuan%2C+Kecakapan%2C+dan+Tanggung+Jawab
+https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fsurat-buat-habib-husein-benarkah-ai-merusak-daya-pikir-kita%2F&text=Surat+Buat+Habib+Husein%3A+Benarkah+AI+Membahayakan+Daya+Berpikir+Kita%3F
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fpelajaran-natal-untuk-para-penguasa-yang-terlalu-mencintai-jabatannya%2F&text=Pelajaran+Natal+untuk+Para+Penguasa+yang+Terlalu+Mencintai+Jabatannya
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fpohon-natal-ironi-kebakaran-hutan%2F&text=Ironi+Pohon+Natal+di+Indonesia%3A+yang+Plastik+Tetap+Hijau%2C+yang+Asli+Keburu+Jadi+Abu
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fpolisi-demonstran-dan-seni-mengelola-konflik%2F&text=Polisi%2C+Demonstran%2C+dan+Seni+Mengelola+Konflik
@@ -16393,14 +16404,23 @@ https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Fsewa-innova-r
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fotomojok%2Ftoyota-rush-2026-bikin-kecewa-tapi-tetap-raja-lsuv-indonesia%2F&text=Fans+kecewa+berat%2C+setelah+menunggu+bertahun-tahun%2C+Toyota+Rush+2026+cuma+dapat+make-up+doang%2C+padahal+mobil+yang+orang+bilang+jadul+ini+diam-diam+masih+jadi+raja+LSUV+di+indonesia
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fpojokan%2Fpanduan-wisata-jogja-akhir-tahun-2026%2F&text=Wisata+Jogja+akhir+tahun+2026%3A+Panduan+lengkap+buat+yang+belum+pernah+berwisata+dan+menghabiskan+akhir+tahun+di+jogja
 https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fpojokan%2Ftrauma-naik-bus-dari-terminal-giwangan%2F&text=Trauma+naik+bus+dari+Terminal+Giwangan%3A+Catatan+negatif+Terminal+Giwangan+dari+2016+sampai+2026
-https://mojok.co/awam/urgensi-reshuffle-kabinet-itu-evaluasi-kinerja-atau-bagi-bagi-kursi/
-https://mojok.co/esai/kepsuk/surat-buat-habib-husein-benarkah-ai-merusak-daya-pikir-kita/
-https://mojok.co/tag/habib-husein/
-https://mojok.co/tag/daya-pikir-manusia/
-https://api.whatsapp.com/send?text=Surat+Buat+Habib+Husein%3A+Benarkah+AI+Membahayakan+Daya+Berpikir+Kita%3F+-+https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fsurat-buat-habib-husein-benarkah-ai-merusak-daya-pikir-kita%2F
-https://mojok.co/tag/intelektualitas/
-https://mojok.co/tag/belajar-filsafat/
-https://mojok.co/tag/plato/
-https://mojok.co/wp-content/uploads/2026/12/benarkah-ai-merusak-daya-pikir.webp
-https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fsurat-buat-habib-husein-benarkah-ai-merusak-daya-pikir-kita%2F&text=Surat+Buat+Habib+Husein%3A+Benarkah+AI+Membahayakan+Daya+Berpikir+Kita%3F
-https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Fkepsuk%2Fsurat-buat-habib-husein-benarkah-ai-merusak-daya-pikir-kita%2F
+https://mojok.co/liputan/catatan/drakor-tantara-ungkap-sisi-kelam-industri-musik-sebelum-era-k-pop/
+https://mojok.co/esai/tak-semua-tukang-parkir-layak-dibayar/
+https://mojok.co/tag/parkir/
+https://api.whatsapp.com/send?text=Saya+Bukan+Orang+Pelit%2C+tapi+Tak+Semua+Tukang+Parkir+Layak+Dibayar+-+https%3A%2F%2Fmojok.co%2Fesai%2Ftak-semua-tukang-parkir-layak-dibayar%2F
+https://mojok.co/tag/taking-parkir/
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fesai%2Ftak-semua-tukang-parkir-layak-dibayar%2F
+https://mojok.co/tag/uang-parkir/
+https://mojok.co/author/anwar-kurniawan/
+https://mojok.co/wp-content/uploads/2026/12/Juru-parkir-dengan-papan-parkir-gratis.webp
+https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fesai%2Ftak-semua-tukang-parkir-layak-dibayar%2F&text=Saya+Bukan+Orang+Pelit%2C+tapi+Tak+Semua+Tukang+Parkir+Layak+Dibayar
+https://mojok.co/tag/tantara-netflix/
+https://mojok.co/tag/tantara/
+https://mojok.co/tag/drakor-terbaru-2026/
+https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fdrakor-tantara-ungkap-sisi-kelam-industri-musik-sebelum-era-k-pop%2F
+https://mojok.co/tag/drama-korea/
+https://mojok.co/tag/sejarah-k-pop/
+https://x.com/intent/tweet?url=https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fdrakor-tantara-ungkap-sisi-kelam-industri-musik-sebelum-era-k-pop%2F&text=Tantara%3A+Nasib+Getir+Musisi+Bawah+Tanah+Korea+Selatan+sebelum+K-Pop+Gemerlap+seperti+Sekarang
+https://mojok.co/tag/review-tantara/
+https://mojok.co/wp-content/uploads/2026/12/tantara.webp
+https://api.whatsapp.com/send?text=Tantara%3A+Nasib+Getir+Musisi+Bawah+Tanah+Korea+Selatan+sebelum+K-Pop+Gemerlap+seperti+Sekarang+-+https%3A%2F%2Fmojok.co%2Fliputan%2Fcatatan%2Fdrakor-tantara-ungkap-sisi-kelam-industri-musik-sebelum-era-k-pop%2F
